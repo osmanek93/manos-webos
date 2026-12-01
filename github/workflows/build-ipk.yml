@@ -1,14 +1,16 @@
+
 name: webOS IPK derle
+
 on:
   workflow_dispatch:
   push:
-    paths:
-      - 'webos-app/**'
-      - '.github/workflows/build-ipk.yml'
+    branches:
+      - main
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Kaynak kodu al
         uses: actions/checkout@v4
